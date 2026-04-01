@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Meta información: Generado con IA para asegurar buenas prácticas de SEO y accesibilidad -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PetSEO - Servicio profesional de paseo y cuidado de mascotas en tu ciudad. Paseos seguros y divertidos para tu mejor amigo.">
+    <meta name="keywords" content="paseo de mascotas, cuidado de perros, servicio profesional">
+    
+    <title>PetSEO - Paseo de Mascotas Profesional</title>
+    
+    <!-- Bootstrap CSS: Framework para diseño responsivo - Seleccionado con IA para optimizar compatibilidad -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        /* Estilos personalizados: Diseño generado con asistencia de IA */
+        :root {
+            --color-primary: #FF6B6B;
+            --color-secondary: #4ECDC4;
+            --color-dark: #2D3436;
+            --color-light: #F7F9FC;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--color-dark);
+        }
+
+        /* Header: Estructura semántica con IA para mejor accesibilidad */
+        header {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo::before {
+            content: "🐾";
+            font-size: 2rem;
+        }
+
+        /* Navegación: Accesible con IA para mejorar contraste y tamaño de enlaces */
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            background-color: rgba(255, 255, 255, 0.2);
+            outline: 2px solid white;
+            outline-offset: 2px;
+        }
+
+        /* Main sections: Diseño generado con IA para flujo de lectura óptimo */
+        main {
+            min-height: calc(100vh - 200px);
+        }
+
+        section {
+            padding: 4rem 0;
+            border-bottom: 1px solid #E8EAED;
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 2rem;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* Sección de Servicios: Tarjetas con IA para mejor visibilidad */
+        .service-card {
+            background: white;
+            border: 2px solid #E8EAED;
+            border-radius: 10px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            min-height: 100%;
+        }
+
+        .service-card:hover {
+            border-color: var(--color-secondary);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+
+        /* Sección Nosotros: Imagen y texto con IA para equilibrio visual */
+        .about-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-content h3 {
+            color: var(--color-secondary);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        /* Formulario de Contacto: Accesible con IA, con etiquetas claras */
+        .contact-form {
+            background: var(--color-light);
+            padding: 2rem;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: var(--color-dark);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .form-control {
+            border: 2px solid #E8EAED;
+            padding: 0.75rem;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            min-height: 44px;
+            color: var(--color-dark);
+        }
+
+        .form-control:focus {
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.1);
+            outline: none;
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Botón de envío: Generado con IA para accesibilidad */
+        .btn-submit {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            min-height: 44px;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .btn-submit:hover,
+        .btn-submit:focus {
+            opacity: 0.9;
+            box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+            outline: 2px solid var(--color-primary);
+            outline-offset: 2px;
+        }
+
+        /* Footer: Semántico con IA */
+        footer {
+            background: var(--color-dark);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            margin: 0;
+            line-height: 1.8;
+        }
+
+        /* Utilidades: Generadas con IA para consistencia */
+        .text-center {
+            text-align: center;
+        }
+
+        .mt-5 {
+            margin-top: 3rem;
+        }
+
+        /* Accesibilidad: Skip link generado con IA */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--color-primary);
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            z-index: 100;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* Responsive: Breakpoints generados con IA para móvil */
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2rem;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            nav a {
+                width: 100%;
+                justify-content: center;
+                margin-bottom: 0.25rem;
+            }
+
+            section {
+                padding: 2rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip link para accesibilidad: Generado con IA para cumplir WCAG -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Header: Estructura HTML5 semántica -->
+    <header>
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="logo">PetSEO</div>
+                </div>
+                <div class="col-md-6">
+                    <!-- Navegación: Accesible con ARIA y atributos semánticos -->
+                    <nav role="navigation" aria-label="Navegación principal" class="d-flex justify-content-end">
+                        <a href="#inicio">Inicio</a>
+                        <a href="#servicios">Servicios</a>
+                        <a href="#nosotros">Nosotros</a>
+                        <a href="#contacto">Contacto</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content: Estructura HTML5 con id para skip link -->
+    <main id="main-content">
+        <!-- Sección 1: Inicio (Hero Section) -->
+        <section id="inicio" class="bg-light py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 text-center text-lg-start">
+                        <h1 style="color: var(--color-primary); font-size: 3rem; margin-bottom: 1rem;">
+                            🐕 Tu Mejor Amigo Merece Paseos Increíbles
+                        </h1>
+                        <p style="font-size: 1.2rem; color: #555; margin-bottom: 2rem;">
+                            Servicio profesional de paseo de mascotas con cuidado, seguridad y diversión garantizada.
+                        </p>
+                        <a href="#contacto" class="btn-submit" style="display: inline-block; max-width: 200px;">
+                            Contáctanos Ahora
+                        </a>
+                    </div>
+                    <div class="col-lg-6 text-center">
+                        <!-- Imagen con alt descriptivo: IA generó el alt para accesibilidad -->
+                        <img src="https://via.placeholder.com/400x300?text=Paseo+de+Mascotas" 
+                             alt="Grupo de perros felices en un paseo con su cuidador profesional en el parque" 
+                             class="img-fluid rounded" style="max-width: 100%; height: auto;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 2: Servicios -->
+        <section id="servicios" class="py-5">
+            <div class="container">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                
+                <div class="row g-4">
+                    <!-- Artículo 1: Paseo Básico (IA generó descripción) -->
+                    <div class="col-lg-4 col-md-6">
+                        <article class="service-card">
+                            <div class="service-icon">🚶‍♂️</div>
+                            <h3>Paseo Básico</h3>
+                            <p>
+                                Paseos de 30 minutos en zona residencial segura. Ideal para mascotas con rutina establecida 
+                                que necesitan ejercicio diario moderado. Incluye recogida en tu hogar.
+                            </p>
+                            <p style="font-weight: bold; color: var(--color-secondary);">$15 / paseo</p>
+                        </article>
+                    </div>
+
+                    <!-- Artículo 2: Paseo Aventura -->
+                    <div class="col-lg-4 col-md-6">
+                        <article class="service-card">
+                            <div class="service-icon">🏞️</div>
+                            <h3>Paseo Aventura</h3>
+                            <p>
+                                Paseos de 60 minutos en parques naturales y áreas recreativas. Perfecto para mascotas 
+                                enérgicas que adoran la naturaleza y nuevas experiencias. Fotos incluidas.
+                            </p>
+                            <p style="font-weight: bold; color: var(--color-secondary);">$25 / paseo</p>
+                        </article>
+                    </div>
+
+                    <!-- Artículo 3: Cuidado Diurno -->
+                    <div class="col-lg-4 col-md-6">
+                        <article class="service-card">
+                            <div class="service-icon">🏠</div>
+                            <h3>Cuidado Diurno</h3>
+                            <p>
+                                Servicio completo de jornada: paseos, alimentación y compañía. Ideal cuando trabajas 
+                                todo el día. Tu mascota estará segura y feliz en buenas manos.
+                            </p>
+                            <p style="font-weight: bold; color: var(--color-secondary);">$50 / día</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Nosotros (Sobre Nosotros) -->
+        <section id="nosotros" class="py-5" style="background: var(--color-light);">
+            <div class="container">
+                <h2 class="section-title">Sobre Nosotros</h2>
+                
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <!-- Imagen con alt generado por IA para accesibilidad -->
+                        <img src="https://via.placeholder.com/400x400?text=Nuestro+Equipo" 
+                             alt="Equipo profesional de cuidadores de mascotas con sonrisa amigable rodeados de perros felices en el parque"
+                             class="about-image">
+                    </div>
+                    <div class="col-lg-6 about-content">
+                        <h3>Protegedores de Mascotas desde 2020</h3>
+                        <p>
+                            En PetSEO, creemos que cada mascota merece atención profesional y amor. Nuestro equipo 
+                            está compuesto por cuidadores certificados con más de 15 años de experiencia combinada 
+                            en el cuidado animal.
+                        </p>
+                        <p>
+                            <strong>Nuestros valores:</strong>
+                        </p>
+                        <ul style="line-height: 2;">
+                            <li>✅ Seguridad garantizada en cada paseo</li>
+                            <li>✅ Trato profesional y amoroso</li>
+                            <li>✅ Comunicación constante con los dueños</li>
+                            <li>✅ Experiencia en todo tipo de razas</li>
+                            <li>✅ Precios justos y transparentes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: Contacto (Formulario accesible) -->
+        <section id="contacto" class="py-5">
+            <div class="container">
+                <h2 class="section-title">Contáctanos</h2>
+                
+                <!-- Formulario accesible: Etiquetas claras, atributos semánticos y IA para WCAG -->
+                <form class="contact-form" method="POST" action="#" novalidate>
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre completo *</label>
+                        <input 
+                            type="text" 
+                            id="nombre" 
+                            name="nombre" 
+                            class="form-control" 
+                            placeholder="Tu nombre"
+                            required
+                            minlength="3"
+                            aria-describedby="nombre-help">
+                        <small id="nombre-help" class="form-text text-muted">Mínimo 3 caracteres</small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Correo electrónico *</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            class="form-control" 
+                            placeholder="tu@email.com"
+                            required
+                            aria-describedby="email-help">
+                        <small id="email-help" class="form-text text-muted">Formato válido: ejemplo@dominio.com</small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="telefono" class="form-label">Teléfono</label>
+                        <input 
+                            type="tel" 
+                            id="telefono" 
+                            name="telefono" 
+                            class="form-control" 
+                            placeholder="+1 (555) 123-4567"
+                            aria-describedby="telefono-help">
+                        <small id="telefono-help" class="form-text text-muted">Opcional, pero recomendado</small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mascota" class="form-label">Nombre de tu mascota *</label>
+                        <input 
+                            type="text" 
+                            id="mascota" 
+                            name="mascota" 
+                            class="form-control" 
+                            placeholder="¿Cómo se llama tu mejor amigo?"
+                            required
+                            aria-describedby="mascota-help">
+                        <small id="mascota-help" class="form-text text-muted">Nos encanta conocer a nuestros amigos peludos</small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mensaje" class="form-label">Mensaje *</label>
+                        <textarea 
+                            id="mensaje" 
+                            name="mensaje" 
+                            class="form-control" 
+                            placeholder="Cuéntanos sobre tu mascota, qué servicio te interesa, o tus preguntas"
+                            required
+                            minlength="10"
+                            aria-describedby="mensaje-help"></textarea>
+                        <small id="mensaje-help" class="form-text text-muted">Mínimo 10 caracteres</small>
+                    </div>
+
+                    <div class="mb-3 form-check">
+                        <!-- Checkbox con IA para consentimiento de datos -->
+                        <input 
+                            type="checkbox" 
+                            class="form-check-input" 
+                            id="terminos" 
+                            name="terminos"
+                            required>
+                        <label class="form-check-label" for="terminos">
+                            Acepto recibir comunicaciones de PetSEO sobre promociones y actualizaciones *
+                        </label>
+                    </div>
+
+                    <!-- Botón de envío accesible -->
+                    <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                    
+                    <!-- Información adicional: IA agregó para mejor UX -->
+                    <p style="text-align: center; margin-top: 1rem; color: #666; font-size: 0.9rem;">
+                        Responderemos en menos de 24 horas
+                    </p>
+                </form>
+
+                <!-- Información de contacto alternativa -->
+                <div class="row mt-5 text-center">
+                    <div class="col-md-4">
+                        <h4 style="color: var(--color-primary);">📞 Teléfono</h4>
+                        <p><a href="tel:+5551234567" style="color: var(--color-secondary); text-decoration: none;">+1 (555) 123-4567</a></p>
+                    </div>
+                    <div class="col-md-4">
+                        <h4 style="color: var(--color-primary);">📧 Email</h4>
+                        <p><a href="mailto:info@petseo.com" style="color: var(--color-secondary); text-decoration: none;">info@petseo.com</a></p>
+                    </div>
+                    <div class="col-md-4">
+                        <h4 style="color: var(--color-primary);">📍 Ubicación</h4>
+                        <p>Tu Ciudad Local, País</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer: Estructura HTML5 semántica -->
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2026 PetSEO. Todos los derechos reservados. Servicio de paseo de mascotas profesional.</p>
+            <p style="font-size: 0.9rem; margin-top: 1rem;">
+                Teléfono: +1 (555) 123-4567 | Email: info@petseo.com | 
+                <a href="#" style="color: var(--color-secondary); text-decoration: none;">Política de Privacidad</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS: Para componentes interactivos opcionales -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script de validación del formulario: Generado con IA para UX mejorada -->
+    <script>
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validación básica del formulario
+            const nombre = document.getElementById('nombre').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const mensaje = document.getElementById('mensaje').value.trim();
+            
+            if (!nombre || !email || !mensaje) {
+                alert('Por favor, completa todos los campos requeridos.');
+                return;
+            }
+            
+            // Validación de email simple
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('Por favor, ingresa un correo electrónico válido.');
+                return;
+            }
+            
+            // Si todo es válido (en producción, aquí se enviaría al servidor)
+            alert('¡Gracias por tu mensaje! Nos pondremos en contacto pronto.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
